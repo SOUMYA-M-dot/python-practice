@@ -1,0 +1,7 @@
+x = ("apple", "banana", "cherry")
+print(x)
+y = list(x)
+y.append("orange")
+print(y)
+x=tuple(y)
+print(y)
